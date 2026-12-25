@@ -297,7 +297,7 @@ The following example demonstrates how an application could obtain information a
 <pre highlight="js">
 // `planes` will track all detected planes that the application is aware of,
 // and at what timestamp they were updated. Initially, this is an empty map.
-const planes = Map();
+const planes = new Map();
 
 function onXRFrame(timestamp, frame) {
   const detectedPlanes = frame.detectedPlanes;
